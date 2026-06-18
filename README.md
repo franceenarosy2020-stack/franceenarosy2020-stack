@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Franceena Rosy
 
-<!--
-**franceenarosy2020-stack/franceenarosy2020-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science and Engineering student (KTU).
 
-Here are some ideas to get you started:
+## Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Data Structures
+- DBMS
+- Python
+- Git & GitHub
+- Web Development
+
+## Interests
+
+- Building software projects
+- Improving problem-solving skills
+- Learning new technologies
+
+## GitHub
+
+- Mini Project
+- Personal Projects
+- Lab Repositories
+
+Thanks for visiting my profile.
